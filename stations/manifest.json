@@ -1,0 +1,750 @@
+{
+ "8f6646dc-222a-4cbf-9f48-4bd60fea4493": {
+  "name": "NBC News Radio",
+  "src": "letter",
+  "abbr": "NR"
+ },
+ "somafm-groovesalad-hls": {
+  "name": "SomaFM Groove Salad (HLS)",
+  "src": "letter",
+  "abbr": "SG"
+ },
+ "ba3ad919-0516-485c-bce6-b27c4492ab14": {
+  "name": "Z100 - New York's #1 Hit Music Station WHTZ",
+  "src": "letter",
+  "abbr": "WHTZ"
+ },
+ "c76686ca-a8b9-4db9-9839-1470c9599623": {
+  "name": "102.7 KIIS FM",
+  "src": "letter",
+  "abbr": "KIIS"
+ },
+ "zc6951": {
+  "name": "iHeartRadio Cafe (Mellow Rock)",
+  "src": "letter",
+  "abbr": "IC"
+ },
+ "nu-metal-radio-hls": {
+  "name": "Nu Metal Radio",
+  "src": "letter",
+  "abbr": "NM"
+ },
+ "zc4257": {
+  "name": "106.1 KISS FM (Seattle)",
+  "src": "favicon"
+ },
+ "zc5060": {
+  "name": "iHeart80s Radio",
+  "src": "favicon"
+ },
+ "bbd2fa5a-0b6c-4833-81b4-ca69acb8f264": {
+  "name": "Hip Hop Workout Radio",
+  "src": "favicon"
+ },
+ "zc4802": {
+  "name": "American Top 40",
+  "src": "letter",
+  "abbr": "AT"
+ },
+ "zc6843": {
+  "name": "iHeart70s Radio",
+  "src": "favicon"
+ },
+ "zc6834": {
+  "name": "iHeart90s Radio",
+  "src": "letter",
+  "abbr": "IR"
+ },
+ "zc4717": {
+  "name": "iHeart Real Oldies",
+  "src": "letter",
+  "abbr": "IR"
+ },
+ "zc6946": {
+  "name": "Dance Nation 90s",
+  "src": "letter",
+  "abbr": "DN"
+ },
+ "zc4439": {
+  "name": "iHeart Cool Oldies",
+  "src": "letter",
+  "abbr": "IC"
+ },
+ "zc6882": {
+  "name": "iHeart50s Radio",
+  "src": "letter",
+  "abbr": "IR"
+ },
+ "zc6168": {
+  "name": "The Bull 92.5 / 93.3",
+  "src": "letter",
+  "abbr": "BT"
+ },
+ "zc561": {
+  "name": "Y100 WHYI (Miami)",
+  "src": "letter",
+  "abbr": "WHYI"
+ },
+ "zc6870": {
+  "name": "90s Country Radio",
+  "src": "letter",
+  "abbr": "CR"
+ },
+ "zc2823": {
+  "name": "WFLA 970 NewsRadio (Tampa Bay)",
+  "src": "letter",
+  "abbr": "WFLA"
+ },
+ "zc7729": {
+  "name": "WBZ NewsRadio 1030 (Boston)",
+  "src": "letter",
+  "abbr": "WBZ"
+ },
+ "zc1397": {
+  "name": "104.1 The Edge",
+  "src": "favicon"
+ },
+ "zc2169": {
+  "name": "102.3 The Beat (Austin)",
+  "src": "letter",
+  "abbr": "BA"
+ },
+ "0226ab78-490b-4d86-aec3-c73b49048554": {
+  "name": "94.5 The Buzz Houston's Rock and Alternative",
+  "src": "letter",
+  "abbr": "BH"
+ },
+ "zc7189": {
+  "name": "iHeart Indie Radio",
+  "src": "favicon"
+ },
+ "zc7750": {
+  "name": "WRKO 680 News Talk (Boston)",
+  "src": "letter",
+  "abbr": "WRKO"
+ },
+ "zc7730": {
+  "name": "100.7 WZLX Classic Rock (Boston)",
+  "src": "letter",
+  "abbr": "WZLX"
+ },
+ "zc201": {
+  "name": "ALT 98.7 KYSR (Los Angeles)",
+  "src": "letter",
+  "abbr": "KYSR"
+ },
+ "zc217": {
+  "name": "KFBK 1530 NewsRadio (Sacramento)",
+  "src": "letter",
+  "abbr": "KFBK"
+ },
+ "zc1749": {
+  "name": "WTAM 1100 NewsRadio (Cleveland)",
+  "src": "letter",
+  "abbr": "WTAM"
+ },
+ "zc1473": {
+  "name": "KTU 103.5 The Beat of New York",
+  "src": "favicon"
+ },
+ "zc6437": {
+  "name": "Smells Like the 90s (iHeart)",
+  "src": "favicon"
+ },
+ "zc8681": {
+  "name": "Yacht Rock Radio",
+  "src": "favicon"
+ },
+ "zc1497": {
+  "name": "Country 107.3 WRWD",
+  "src": "favicon"
+ },
+ "zc1913": {
+  "name": "101.9 The Twister",
+  "src": "favicon"
+ },
+ "f604751e-e902-4e6e-9996-9d2c974d450f": {
+  "name": "Q104.3 New York's Classic Rock",
+  "src": "letter",
+  "abbr": "QY"
+ },
+ "zc849": {
+  "name": "103.5 KISS FM Chicago (WKSC)",
+  "src": "letter",
+  "abbr": "KISS"
+ },
+ "zc6950": {
+  "name": "Alternative Rewind (iHeart)",
+  "src": "letter",
+  "abbr": "AR"
+ },
+ "zc6855": {
+  "name": "Gator 107.9",
+  "src": "letter",
+  "abbr": "G"
+ },
+ "zc4418": {
+  "name": "iHeart Country Radio",
+  "src": "letter",
+  "abbr": "IC"
+ },
+ "zc4435": {
+  "name": "iHeart Country Classics",
+  "src": "letter",
+  "abbr": "IC"
+ },
+ "zc7787": {
+  "name": "102.5 KZOK Classic Rock (Seattle)",
+  "src": "letter",
+  "abbr": "KZOK"
+ },
+ "zc2509": {
+  "name": "HOT 99.5 Washington (WIHT)",
+  "src": "letter",
+  "abbr": "WIHT"
+ },
+ "zc3973": {
+  "name": "Buckeye Country 94.3",
+  "src": "letter",
+  "abbr": "BC"
+ },
+ "zc2677": {
+  "name": "FM 106.1 Country",
+  "src": "letter",
+  "abbr": "FC"
+ },
+ "zc2157": {
+  "name": "The Big 98 WSIX (Nashville)",
+  "src": "letter",
+  "abbr": "WSIX"
+ },
+ "zc2073": {
+  "name": "97.5 WCOS Country",
+  "src": "letter",
+  "abbr": "WCOS"
+ },
+ "zc237": {
+  "name": "101.5 KGB Rock (San Diego)",
+  "src": "letter",
+  "abbr": "KGB"
+ },
+ "zc1741": {
+  "name": "100.7 WMMS (Cleveland)",
+  "src": "letter",
+  "abbr": "WMMS"
+ },
+ "58aa2d3d-77be-4b16-bb70-71caf25d810d": {
+  "name": "Channel 955",
+  "src": "letter",
+  "abbr": "C"
+ },
+ "80c9611b-4195-4116-a547-94051966742f": {
+  "name": "99.9 Kiss Country",
+  "src": "letter",
+  "abbr": "KC"
+ },
+ "zc857": {
+  "name": "Rock 95.5 WCHI (Chicago)",
+  "src": "letter",
+  "abbr": "WCHI"
+ },
+ "zc6377": {
+  "name": "iHeart Classical Highlights",
+  "src": "favicon"
+ },
+ "zc7934": {
+  "name": "iHeart Lost 80s",
+  "src": "letter",
+  "abbr": "IL"
+ },
+ "zc4978": {
+  "name": "Christian Top 20",
+  "src": "favicon"
+ },
+ "zc1097": {
+  "name": "KISS 108 Boston (WXKS)",
+  "src": "letter",
+  "abbr": "KISS"
+ },
+ "zc4892": {
+  "name": "104.3 Hallelujah FM",
+  "src": "favicon"
+ },
+ "zc2137": {
+  "name": "95.7 Hallelujah FM",
+  "src": "letter",
+  "abbr": "HF"
+ },
+ "zc1997": {
+  "name": "Q102 Philadelphia (WIOQ)",
+  "src": "letter",
+  "abbr": "WIOQ"
+ },
+ "zc2665": {
+  "name": "Rewind 92.1 (Madison WI)",
+  "src": "letter",
+  "abbr": "RM"
+ },
+ "zc5144": {
+  "name": "Trancid - Trance Radio",
+  "src": "letter",
+  "abbr": "TT"
+ },
+ "zc7079": {
+  "name": "Vinyl Jazz (iHeart)",
+  "src": "letter",
+  "abbr": "VI"
+ },
+ "zc1297": {
+  "name": "Z107.7 (St. Louis)",
+  "src": "favicon"
+ },
+ "zc4455": {
+  "name": "iHeart Big Classic Hits",
+  "src": "letter",
+  "abbr": "IB"
+ },
+ "zc6770": {
+  "name": "Hallelujah 910 AM",
+  "src": "letter",
+  "abbr": "HA"
+ },
+ "zc6656": {
+  "name": "UP! 98.7",
+  "src": "letter",
+  "abbr": "U"
+ },
+ "zc4242": {
+  "name": "Smooth Jazz (iHeart)",
+  "src": "favicon"
+ },
+ "iheart-1010-wins": {
+  "name": "1010 WINS - New York All News",
+  "src": "letter",
+  "abbr": "WINS"
+ },
+ "iheart-710-wor": {
+  "name": "710 WOR - News Talk New York",
+  "src": "letter",
+  "abbr": "WOR"
+ },
+ "iheart-700wlw": {
+  "name": "700 WLW - News Talk Cincinnati",
+  "src": "letter",
+  "abbr": "WLW"
+ },
+ "iheart-bloomberg-960": {
+  "name": "Bloomberg Radio 960 (San Francisco)",
+  "src": "letter",
+  "abbr": "BS"
+ },
+ "iheart-wraw-1340": {
+  "name": "NewsRadio 1340 WRAW (Reading PA)",
+  "src": "letter",
+  "abbr": "WRAW"
+ },
+ "kqed-885-hls": {
+  "name": "KQED 88.5 - NPR News San Francisco",
+  "src": "letter",
+  "abbr": "KQED"
+ },
+ "gbh-news-897-hls": {
+  "name": "GBH News 89.7 - WGBH Boston",
+  "src": "letter",
+  "abbr": "WGBH"
+ },
+ "iheart-kfi-640": {
+  "name": "KFI 640 - News/Talk Los Angeles",
+  "src": "letter",
+  "abbr": "KFI"
+ },
+ "iheart-koa-850": {
+  "name": "KOA 850 - News/Talk Denver",
+  "src": "letter",
+  "abbr": "KOA"
+ },
+ "iheart-ktrh-740": {
+  "name": "NewsRadio 740 KTRH (Houston)",
+  "src": "letter",
+  "abbr": "KTRH"
+ },
+ "iheart-woai-1200": {
+  "name": "1200 WOAI News/Talk (San Antonio)",
+  "src": "letter",
+  "abbr": "WOAI"
+ },
+ "iheart-wood-1300": {
+  "name": "WOOD 1300/106.9 News/Talk (Grand Rapids)",
+  "src": "letter",
+  "abbr": "WOOD"
+ },
+ "npr-24-7-hls": {
+  "name": "NPR 24/7 Program Stream",
+  "src": "letter",
+  "abbr": "NP"
+ },
+ "iheart-wham-1180": {
+  "name": "WHAM 1180 - News/Talk Rochester",
+  "src": "letter",
+  "abbr": "WHAM"
+ },
+ "abc-news-radio-hls": {
+  "name": "ABC News Radio",
+  "src": "letter",
+  "abbr": "AN"
+ },
+ "taliferro-downtempo": {
+  "name": "Taliferro Radio (Downtempo)",
+  "src": "letter",
+  "abbr": "TD"
+ },
+ "kjazz-881": {
+  "name": "KJazz 88.1 KKJZ (Long Beach)",
+  "src": "letter",
+  "abbr": "KKJZ"
+ },
+ "kjazz-hd2": {
+  "name": "KJazz 88.1 HD2",
+  "src": "letter",
+  "abbr": "KH"
+ },
+ "kmhd-891": {
+  "name": "KMHD Jazz 89.1 (Portland)",
+  "src": "letter",
+  "abbr": "KMHD"
+ },
+ "wcrb-classical": {
+  "name": "WCRB 99.5 Classical New England",
+  "src": "letter",
+  "abbr": "WCRB"
+ },
+ "wuft-classic": {
+  "name": "WUFT Classic 89.1 (Gainesville)",
+  "src": "letter",
+  "abbr": "WUFT"
+ },
+ "klove-971": {
+  "name": "K-Love 97.1 (Nashville)",
+  "src": "letter",
+  "abbr": "KL"
+ },
+ "the-vine": {
+  "name": "The Vine 90.9 / 105.5",
+  "src": "letter",
+  "abbr": "VT"
+ },
+ "lifetalk-radio": {
+  "name": "LifeTalk Radio",
+  "src": "favicon"
+ },
+ "big8-radio": {
+  "name": "Big 8 Radio (50s-70s)",
+  "src": "favicon"
+ },
+ "region-uk-bbc-world-service": {
+  "name": "BBC World Service",
+  "src": "favicon"
+ },
+ "region-uk-bbc-radio-4": {
+  "name": "BBC Radio 4",
+  "src": "favicon"
+ },
+ "region-uk-bbc-radio-5-live": {
+  "name": "BBC Radio 5 Live",
+  "src": "favicon"
+ },
+ "region-uk-bbc-radio-2": {
+  "name": "BBC Radio 2",
+  "src": "favicon"
+ },
+ "region-uk-bbc-radio-1": {
+  "name": "BBC Radio 1",
+  "src": "letter",
+  "abbr": "BR"
+ },
+ "region-uk-bbc-radio-6-music": {
+  "name": "BBC Radio 6 Music",
+  "src": "favicon"
+ },
+ "region-uk-bbc-radio-3": {
+  "name": "BBC Radio 3",
+  "src": "favicon"
+ },
+ "region-uk-bbc-live-news": {
+  "name": "BBC Live News",
+  "src": "favicon"
+ },
+ "region-ca-680-news-toronto": {
+  "name": "680 News Toronto",
+  "src": "letter",
+  "abbr": "TN"
+ },
+ "region-ca-ici-radio-canada-premi-re-montr-al": {
+  "name": "ICI Radio-Canada Première Montréal",
+  "src": "letter",
+  "abbr": "IC"
+ },
+ "region-ca-cjcl-sportsnet-590-the-fan": {
+  "name": "CJCL Sportsnet 590 The Fan",
+  "src": "favicon"
+ },
+ "region-au-abc-newsradio": {
+  "name": "ABC NewsRadio",
+  "src": "favicon"
+ },
+ "region-au-abc-radio-sydney": {
+  "name": "ABC Radio Sydney",
+  "src": "letter",
+  "abbr": "AS"
+ },
+ "region-au-abc-jazz": {
+  "name": "ABC Jazz",
+  "src": "favicon"
+ },
+ "region-au-abc-country": {
+  "name": "ABC Country",
+  "src": "favicon"
+ },
+ "region-au-abc-sport": {
+  "name": "ABC Sport",
+  "src": "letter",
+  "abbr": "AS"
+ },
+ "region-es-cadena-100": {
+  "name": "CADENA 100",
+  "src": "favicon"
+ },
+ "region-es-rock-fm": {
+  "name": "Rock FM",
+  "src": "letter",
+  "abbr": "RF"
+ },
+ "region-es-megastar-fm": {
+  "name": "MegaStar FM",
+  "src": "letter",
+  "abbr": "MF"
+ },
+ "region-es-onda-cero-espa-a": {
+  "name": "ONDA CERO (España)",
+  "src": "letter",
+  "abbr": "OC"
+ },
+ "region-jp-nhk-world-radio-japan": {
+  "name": "NHK World Radio Japan",
+  "src": "letter",
+  "abbr": "NW"
+ },
+ "region-kr-cbs-music-fm": {
+  "name": "CBS Music FM",
+  "src": "letter",
+  "abbr": "CM"
+ },
+ "region-kr-ytn-radio": {
+  "name": "YTN Radio",
+  "src": "letter",
+  "abbr": "YR"
+ },
+ "region-kr-tbs-fm-95-1": {
+  "name": "TBS FM 95.1",
+  "src": "favicon"
+ },
+ "region-kr-tbs-efm-101-3": {
+  "name": "TBS eFM 101.3",
+  "src": "letter",
+  "abbr": "TE"
+ },
+ "region-kr-ebs-fm-104-5": {
+  "name": "EBS FM 104.5",
+  "src": "letter",
+  "abbr": "EF"
+ },
+ "region-cn-beijing-news-945": {
+  "name": "北京新闻广播",
+  "src": "favicon"
+ },
+ "region-cn-beijing-jingjinji-1006": {
+  "name": "京津冀之声",
+  "src": "favicon"
+ },
+ "region-cn-beijing-traffic-1039": {
+  "name": "北京交通广播",
+  "src": "favicon"
+ },
+ "region-cn-beijing-music-974": {
+  "name": "北京音乐广播",
+  "src": "favicon"
+ },
+ "region-cn-beijing-art-876": {
+  "name": "北京文艺广播",
+  "src": "favicon"
+ },
+ "region-cn-beijing-city-1025": {
+  "name": "北京城市广播副中心之声",
+  "src": "letter",
+  "abbr": "北京"
+ },
+ "region-cn-cnr1-voice-of-china": {
+  "name": "中国之声",
+  "src": "favicon"
+ },
+ "region-cn-cnr2-business-radio": {
+  "name": "经济之声",
+  "src": "favicon"
+ },
+ "region-cn-cnr3-music-radio": {
+  "name": "音乐之声",
+  "src": "favicon"
+ },
+ "region-cn-cnr9-literature-art-radio": {
+  "name": "文艺之声",
+  "src": "letter",
+  "abbr": "文艺"
+ },
+ "region-cn-cnr7-greater-bay-area-voice": {
+  "name": "粤港澳大湾区之声",
+  "src": "letter",
+  "abbr": "粤港"
+ },
+ "region-cn-cri-hit-fm": {
+  "name": "Hit FM 劲曲调频",
+  "src": "letter",
+  "abbr": "劲曲"
+ },
+ "region-cn-shanghai-donggan-101": {
+  "name": "上海动感101",
+  "src": "letter",
+  "abbr": "上海"
+ },
+ "region-cn-shenzhen-pioneer-898": {
+  "name": "深圳先锋898",
+  "src": "letter",
+  "abbr": "深圳"
+ },
+ "region-cn-guangdong-music-radio": {
+  "name": "广东音乐之声",
+  "src": "letter",
+  "abbr": "广东"
+ },
+ "region-cn-jiangsu-traffic-radio": {
+  "name": "江苏交通广播",
+  "src": "favicon"
+ },
+ "region-cn-sichuan-city-voice": {
+  "name": "四川城市之音",
+  "src": "letter",
+  "abbr": "四川"
+ },
+ "region-cn-henan-my-radio": {
+  "name": "河南My Radio FM90.0",
+  "src": "letter",
+  "abbr": "河南"
+ },
+ "region-cn-hunan-golden-eagle-955": {
+  "name": "湖南金鹰之声（金鹰955）",
+  "src": "letter",
+  "abbr": "湖南"
+ },
+ "region-hk-rthk-radio-1": {
+  "name": "RTHK Radio 1",
+  "src": "favicon"
+ },
+ "region-hk-rthk-radio-2": {
+  "name": "RTHK Radio 2",
+  "src": "letter",
+  "abbr": "R"
+ },
+ "region-hk-rthk-radio-5": {
+  "name": "RTHK Radio 5",
+  "src": "letter",
+  "abbr": "R"
+ },
+ "region-hk-rthk-putonghua-channel": {
+  "name": "RTHK Putonghua Channel",
+  "src": "letter",
+  "abbr": "RP"
+ },
+ "region-hk-rthk-radio-3": {
+  "name": "RTHK Radio 3",
+  "src": "letter",
+  "abbr": "R"
+ },
+ "region-hk-rthk-radio-8": {
+  "name": "RTHK Radio 8",
+  "src": "letter",
+  "abbr": "R"
+ },
+ "region-hk-rthk-radio-6": {
+  "name": "RTHK Radio 6",
+  "src": "letter",
+  "abbr": "R"
+ },
+ "region-hk-metro-finance": {
+  "name": "Metro Finance",
+  "src": "letter",
+  "abbr": "MF"
+ },
+ "region-hk-rthk-radio-4": {
+  "name": "RTHK Radio 4",
+  "src": "letter",
+  "abbr": "R"
+ },
+ "region-mo-voa-macau": {
+  "name": "VOA Macau",
+  "src": "letter",
+  "abbr": "VM"
+ },
+ "region-mo-cgtn-radio-macau-1341-am": {
+  "name": "CGTN Radio - Macau 1341 AM",
+  "src": "letter",
+  "abbr": "CM"
+ },
+ "region-mo-cnr-7-greater-bay-area-voice": {
+  "name": "CNR-7 Greater Bay Area Voice",
+  "src": "letter",
+  "abbr": "CG"
+ },
+ "region-mo-szr-city-fm-97-1-macau": {
+  "name": "SZR City FM 97.1 Macau",
+  "src": "letter",
+  "abbr": "SC"
+ },
+ "region-mo-vila-verde-radio-fm-99-5": {
+  "name": "Vila Verde Radio (FM 99.5)",
+  "src": "letter",
+  "abbr": "VV"
+ },
+ "region-tw-taipei-broadcasting-station": {
+  "name": "Taipei Broadcasting Station",
+  "src": "letter",
+  "abbr": "TB"
+ },
+ "region-tw-rti-taiwan": {
+  "name": "RTI Taiwan",
+  "src": "letter",
+  "abbr": "RT"
+ },
+ "region-tw-police-radio-taipei": {
+  "name": "Police Radio Taipei",
+  "src": "letter",
+  "abbr": "PT"
+ },
+ "region-tw-bcc-news-network": {
+  "name": "BCC News Network",
+  "src": "letter",
+  "abbr": "BN"
+ },
+ "region-tw-bcc-pop-network": {
+  "name": "BCC Pop Network",
+  "src": "letter",
+  "abbr": "BP"
+ },
+ "region-tw-m-radio": {
+  "name": "M Radio",
+  "src": "letter",
+  "abbr": "MR"
+ },
+ "region-tw-radio-icrt": {
+  "name": "Radio ICRT",
+  "src": "favicon"
+ }
+}
